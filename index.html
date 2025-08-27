@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Senha e Imagem - Quiosque</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-container" class="screen">
+    <h1>Digite a senha</h1>
+    <input type="password" id="password" placeholder="Senha" readonly>
+
+    <div id="keypad">
+      <button onclick="addDigit(1)">1</button>
+      <button onclick="addDigit(2)">2</button>
+      <button onclick="addDigit(3)">3</button>
+      <button onclick="addDigit(4)">4</button>
+      <button onclick="addDigit(5)">5</button>
+      <button onclick="addDigit(6)">6</button>
+      <button onclick="addDigit(7)">7</button>
+      <button onclick="addDigit(8)">8</button>
+      <button onclick="addDigit(9)">9</button>
+      <button onclick="clearPassword()">C</button>
+      <button onclick="addDigit(0)">0</button>
+      <button onclick="checkPassword()">OK</button>
+    </div>
+
+    <button class="action-btn" onclick="showRegister()">Cadastrar Novo Usuário</button>
+  </div>
+
+  <div id="register-container" class="screen" style="display:none;">
+    <h1>Cadastrar Usuário</h1>
+    <input type="text" id="new-password" placeholder="Senha">
+    <input type="file" id="new-image" accept="image/*">
+    <button class="action-btn" onclick="registerUser()">Cadastrar</button>
+    <button class="action-btn" onclick="showLogin()">Voltar</button>
+  </div>
+
+  <div id="image-display" class="screen" style="display:none;">
+    <img id="user-image" src="" alt="Imagem do usuário">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

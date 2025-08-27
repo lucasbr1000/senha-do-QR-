@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+input {
+  font-size: 28px;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+  width: 80%;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+#keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  width: 100%;
+}
+
+#keypad button {
+  padding: 25px;
+  font-size: 32px;
+  border: none;
+  border-radius: 15px;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#keypad button:hover {
+  background-color: #45a049;
+}
+
+.action-btn {
+  margin-top: 20px;
+  padding: 15px 25px;
+  font-size: 22px;
+  border-radius: 12px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.action-btn:hover {
+  background-color: #1976D2;
+}
+
+#user-image {
+  max-width: 90%;
+  max-height: 70vh;
+  border-radius: 15px;
+  border: 3px solid #333;
+}
