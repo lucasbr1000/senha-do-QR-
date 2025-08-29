@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiosk Teclado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div id="screen">
+        <input type="password" id="passwordInput" readonly placeholder="Digite a senha">
+        <div id="keypad"></div>
+        <button id="okBtn">OK</button>
+    </div>
+
+    <img id="successImage" src="https://via.placeholder.com/300x200.png?text=ACESSO+LIBERADO" style="display:none;">
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

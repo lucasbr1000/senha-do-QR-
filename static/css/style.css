@@ -1,0 +1,34 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+#passwordInput {
+    font-size: 2em;
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 80%;
+    text-align: center;
+}
+#keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+}
+#keypad button, #okBtn {
+    font-size: 2em;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+}
+#successImage {
+    margin-top: 20px;
+}
